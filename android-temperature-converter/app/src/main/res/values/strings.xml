@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Temperature Converter</string>
+    <string name="heading">Convertisseur de température</string>
+    <string name="temperature_hint">Entrez une valeur</string>
+    <string name="to_celsius">Convertir en Celsius (°C)</string>
+    <string name="to_fahrenheit">Convertir en Fahrenheit (°F)</string>
+    <string name="convert">Convertir</string>
+    <string name="input_empty_error">Veuillez saisir une température valide.</string>
+    <string name="result_template">Résultat : %1$.2f%2$s</string>
+</resources>
